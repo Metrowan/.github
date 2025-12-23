@@ -45,7 +45,7 @@ Su red opera con tecnologías modernas de transporte y acceso, entregando capaci
 
 📍 Operaciones en Chile, Perú y Estados Unidos  
 ✉️ ventas@metrowan.cl  
-📞 +56 9 4000 7405  (Whatsapp)
+📞 +56 9 4000 7405  (Whatsapp)  
 🌐 https://grupometrowan.com  
 
 ---
